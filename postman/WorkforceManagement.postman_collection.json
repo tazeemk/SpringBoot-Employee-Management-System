@@ -1,0 +1,35 @@
+POST /api/attendance/clock-in
+
+POST /api/attendance/clock-out
+
+GET /api/attendance/active
+
+GET /api/attendance/log
+
+GET /api/dashboard
+
+GET /api/overtime/summary/{workerId}
+
+POST /api/overtime/settle/{workerId}
+
+GET /api/sites
+
+GET /api/sites/active
+
+GET /api/sites/{id}
+
+PUT /api/sites/{id}
+
+DELETE /api/sites/{id}
+
+GET /api/workers
+
+GET /api/workers/{id}
+
+GET /api/workers/search
+
+POST /api/workers
+
+PUT /api/workers/{id}
+
+DELETE /api/workers/{id}
